@@ -13,4 +13,8 @@ The server is rooted in `/var/www/` and publicly accessible files are stored in 
 
 If you need a persistent server session, you can connect to a shared tmux server via `wemux attach`. This session is accessible to all users added in the wemux config file at `/usr/local/etc/wemux.conf` under `host_list`. Once in the session, all tmux works as usual, see [this](https://www.hostinger.com/tutorials/tmux-beginners-guide-and-cheat-sheet/) for the most common commands. 
 
+## SSL
+The ssl-certificate is set up with certbot and should renew automatically. Used these instructions: https://certbot.eff.org/instructions?ws=apache&os=ubuntufocal
+
+
  
