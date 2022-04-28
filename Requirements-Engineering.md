@@ -3,4 +3,4 @@
 3. Usecase Diagrams
 4. Class Diagrams
 5. Sequence Diagrams
-6. Biblography
+6. Bibliography
