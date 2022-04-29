@@ -1,7 +1,7 @@
 ## Introduction
-The purpose of this document is to give the respective reader an overview of the general idea and implementation of the momunTUM mobile application and how it is built. 
+The purpose of this document is to give the respective reader an overview of the general idea and implementation of the momenTUM mobile application and how it is built. 
 
-**MomunTUM** is a cross-platform mobile application for collecting and monitoring intervention studies.
+**MomenTUM** is a cross-platform mobile application for collecting and monitoring intervention studies.
 
 It supports:
 
