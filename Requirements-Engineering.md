@@ -36,9 +36,6 @@ It supports:
 ## Usecase Diagram
 [![usecase-tum.png](https://i.postimg.cc/9fMgNPDh/usecase-tum.png)](https://postimg.cc/w1Ck1m5f)
 
-### Class Diagrams
-
-### Sequence Diagrams
 
 ### Bibliography
 > Shatte, A. B. R., & Teague, S. J. (2020). schema: An open-source, distributed mobile platform for deploying mHealth research tools and interventions. BMC Medical Research Methodology, 20(1), 1-12. Retrieved from [https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-020-00973-5](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-020-00973-5)
