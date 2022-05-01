@@ -17,21 +17,21 @@ It supports:
 * [node.js](https://nodejs.org/en/) - Cross-platform JavaScript run-time environment
 * [Chart.js](Chart.js) - Open source HTML5 charts
 
-### Requirements Analysis
-#### User requirements
-> * A user of this application must be a student/subject.
-> * If not registered, a student/subject must register in the mobile app.
-> * A student/subject registered and logged-in will view and complete studies.
-> * A student/subject will have the option to see draft studies that they did not submit yet. 
-> * A student/subject will have access to see already submitted studies.
-> * A student/subject will have access to see already submitted studies.
+## Requirements Analysis
+### User requirements
+* A user of this application must be a student/subject.
+* If not registered, a student/subject must register in the mobile app.
+* A student/subject registered and logged-in will view and complete studies.
+* A student/subject will have the option to see draft studies that they did not submit yet. 
+* A student/subject will have access to see already submitted studies.
+* A student/subject will have access to see already submitted studies.
 
 
-#### System requirements
-> * A user must be able to register.
-> * After registering or logging in, a student/subject can view new and upcoming studies or already submitted/ongoing studies.
-> * A student/subject has the option to logout.
-> * A student/subject can choose notification preferences. 
+### System requirements
+* A user must be able to register. 
+* After registering or logging in, a student/subject can view new and upcoming studies or already submitted/ongoing studies.
+* A student/subject has the option to logout.
+* A student/subject can choose notification preferences. 
 
 ## Usecase Diagram
 [![usecase-tum.png](https://i.postimg.cc/9fMgNPDh/usecase-tum.png)](https://postimg.cc/w1Ck1m5f)
