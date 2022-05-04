@@ -34,7 +34,7 @@ It supports:
 * A student/subject can choose notification preferences. 
 
 ## Usecase Diagram
-[![usecase-tum.png](https://i.postimg.cc/9fMgNPDh/usecase-tum.png)](https://postimg.cc/w1Ck1m5f)
+[![Use-case.png](https://i.postimg.cc/rmxzt3GF/Use-case.png)](https://postimg.cc/8JkT2ynq)
 
 
 ## Bibliography
