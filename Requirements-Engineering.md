@@ -19,11 +19,8 @@ It supports:
 
 ## Requirements Analysis
 ### User requirements
-* A user of this application must be a student/subject.
-* If not registered, a student/subject must register in the mobile app.
-* A student/subject registered and logged-in will view and complete studies.
+* A student/subject will have the option to use the reaction-time test.
 * A student/subject will have the option to see draft studies that they did not submit yet. 
-* A student/subject will have access to see already submitted studies.
 * A student/subject will have access to see already submitted studies.
 
 
