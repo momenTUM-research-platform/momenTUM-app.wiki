@@ -28,9 +28,8 @@ It supports:
 
 
 ### System requirements
-* A user must be able to register. 
-* After registering or logging in, a student/subject can view new and upcoming studies or already submitted/ongoing studies.
-* A student/subject has the option to logout.
+* A student/subject can view new and upcoming studies or already submitted/ongoing studies.
+* A student/subject has the option withdraw from the study
 * A student/subject can choose notification preferences. 
 
 ## Usecase Diagram
