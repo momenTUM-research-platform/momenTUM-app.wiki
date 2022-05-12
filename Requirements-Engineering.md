@@ -22,6 +22,7 @@ It supports:
 * A student/subject will have the option to use the reaction-time test.
 * A student/subject will have the option to see draft studies that they did not submit yet. 
 * A student/subject will have access to see already submitted studies.
+* A student/subject pvt sound needs to 
 
 
 ### System requirements
