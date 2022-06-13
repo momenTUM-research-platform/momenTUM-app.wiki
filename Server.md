@@ -2,12 +2,14 @@
 
 ## Connecting
 
-Connect via ssh to either `http://tuspl22-momentum.srv.mwn.de` or `http://138.246.225.124` 
+Connect via ssh to either `http://tuspl22-momentum.srv.mwn.de` or `http://138.246.225.124`. Note that you must be connected to the private TUM network, either through a VPN or eduroam.
 
-## Apache
-We use apache2 to serve the static & php files
-The configuration file is stored at `/etc/apache2/apache2.conf`
-The server is rooted in `/var/www/` and publicly accessible files are stored in the `html` directory while the private `data.txt` file is located in the `momenTUM` folder. 
+## Architecture
+The backend's code can be found in the [JSON-maker repository](https://github.com/TUMChronobiology/momenTUM-json-maker). It consists of multiple services in the form of docker containers which are orchestrated using docker-compose. At the moment, the following services exist: 
+- The JSON-maker frontend, written in React + TypeScript
+- The JSON-maker server, written in JavaScript with Express as the web-server
+- The Redcap-API, written in Python which aggregates and funnels logs from the app to redcap
+- [NGINX proxy manager](https://github.com/NginxProxyManager/nginx-proxy-manager), which offers a graphical user interface to configure routing of subdirectories to the specific services. At the moment, `/api` leads to the JSON-maker backend while `/redcap` redirects to the RedCap api. 
 
 ## Shared session
 
