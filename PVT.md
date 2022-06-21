@@ -4,7 +4,7 @@
 The test works as follows:
 1. The user clicks on a module of type "pvt".
 2. The tutorial page shows up, with an explanation of how to do the test.
-3. The user clicks on the < start test > button.
+3. The user clicks on the `< start test >` button.
 4. A countdown is being shown, to inform the user, that the test will start in 3 seconds.
 5. Once the countdown is at 0, a blank page with a box is shown.
 6. After a random amount of time, a timer appears inside of the box. It counts upwards.
@@ -15,7 +15,7 @@ The test works as follows:
 11. The final page is shown to the user, the user clicks on submit and gets rerouted to the home page
 
 ## Output to the server
-Once a user clicks on the < submit > button, a HTML-POST is sent to the server specified in the study file.
+Once a user clicks on the `< submit >` button, a HTML-POST is sent to the server specified in the study file.
 The HTML-POST has the following format:
 
 ```
