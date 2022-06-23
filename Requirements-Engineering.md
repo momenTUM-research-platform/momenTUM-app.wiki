@@ -33,7 +33,7 @@ It supports:
 * A student/subject can choose notification preferences. 
 
 ## Usecase Diagram
-`![Use-case.png](https://i.postimg.cc/rmxzt3GF/Use-case.png =250x250)`
+<img src="https://i.postimg.cc/rmxzt3GF/Use-case.png" width="250" height="250">
 
 
 ## Bibliography
