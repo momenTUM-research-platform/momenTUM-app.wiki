@@ -84,7 +84,7 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 
 ```
 
-### Different question objects json requests
+### Different Question Objects
 
 * Instruction
 * Text Input
