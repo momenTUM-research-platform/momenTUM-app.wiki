@@ -12,7 +12,6 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
   ]
 }
 ```
-
 ### Properties
 ```
 {
@@ -101,10 +100,12 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */  
+      }        
     ],
 ...
 ```
@@ -113,11 +114,13 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      "subtype": /* Required String - Accepted values are ```short```, ```long```, and ```numeric``` */          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        "subtype": /* Required String - Accepted values are ```short```, ```long```, and ```numeric``` */ 
+      }         
     ],
 ...
 ```
@@ -127,11 +130,13 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      "subtype": /* Required String - Accepted values are ```date``` (datepicker only), ```time``` (timepicker only), and ```datetime``` (both) */          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        "subtype": /* Required String - Accepted values are ```date``` (datepicker only), ```time``` (timepicker only), and ```datetime``` (both) */
+      }          
     ],
 ...
 ```
@@ -141,12 +146,14 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      "yes_text": /* Required String */,
-      "no_text" : /* Required String */          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        "yes_text": /* Required String */,
+        "no_text" : /* Required String */    
+      }      
     ],
 ...
 ```
@@ -156,14 +163,16 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      "min": /* Required Integer */,
-      "max" : /* Required Integer */,
-      "hint_left": /* Required String */,
-      "hint_right": /* Required String *,          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        "min": /* Required Integer */,
+        "max" : /* Required Integer */,
+        "hint_left": /* Required String */,
+        "hint_right": /* Required String */
+      }          
     ],
 ...
 ```
@@ -172,14 +181,16 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      "radio": /* Required Boolean */,
-      "modal" : /* Required Boolean */,
-      "options": /* Required Array */,
-      "shuffle": /* Required Boolean *,          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        "radio": /* Required Boolean */,
+        "modal" : /* Required Boolean */,
+        "options": /* Required Array */,
+        "shuffle": /* Required Boolean */
+      }     
     ],
 ...
 ```
@@ -189,13 +200,15 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      "subtype": /* Required String - Accepted values are ```video```, ```audio```, and ```image``` */,
-      "src" : /* Required String */,
-      "thumb": /* Required String */          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        "subtype": /* Required String - Accepted values are ```video```, ```audio```, and ```image``` */,
+        "src" : /* Required String */,
+        "thumb": /* Required String */ 
+      }         
     ],
 ...
 ```
@@ -205,17 +218,20 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 ...
     "questions": [
-      "id": /* Required String */,
-      "type": /* Required String */,
-      "text": /* Required String */,
-      "required": /* Required Boolean */,
-      ...
-      "hide_id": /* Required String */,
-      "hide_value" : /* Required String/Boolean */,
-      "hide_if": /* Required Boolean */          
+      {
+        "id": /* Required String */,
+        "type": /* Required String */,
+        "text": /* Required String */,
+        "required": /* Required Boolean */,
+        ...
+        "hide_id": /* Required String */,
+        "hide_value" : /* Required String/Boolean */,
+        "hide_if": /* Required Boolean */ 
+      }         
     ],
 ...
 ```
+
 
 
 
