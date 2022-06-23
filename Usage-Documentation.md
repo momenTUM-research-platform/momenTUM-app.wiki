@@ -233,7 +233,7 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 
 # Parameter Explanation 
-#### Properties
+### Properties
 The properties object must define the following attributes:
 
 | Property | Type | Description | Example |
@@ -250,7 +250,7 @@ The properties object must define the following attributes:
 | ```post_url``` | String | An endpoint to receive participant responses (POST data) from the app. | ```"post_url": "https://getschema.app/post.php"``` |
 | ```conditions``` | Array | A list of conditions that participants can be randomised into. | ```"conditions": [ "Control", "Intervention" ] ``` |
 | ```cache``` | Boolean | Indicates whether media elements will be cached for offline mode during study enrollment. Note: media should be optimised to reduce download times. | ```"cache": true ``` |
-#### Modules
+### Modules
 The properties of a module object are defined as follows:
 
 | Property | Type | Description | Example |
@@ -313,7 +313,7 @@ The properties are defined as follows:
 | ```questions``` | Array | An array containing all of the questions for this section of the module. | See *questions*. |
 | ```shuffle``` | Boolean | Used for counterbalancing. If ```true```, the order of the questions in this section will be randomised. | ```"shuffle": true``` |
 
-#### Questions
+### Questions
 There are several types of question object that can be added to a section, including:
 
 * Instruction
@@ -323,7 +323,8 @@ There are several types of question object that can be added to a section, inclu
 * Slider
 * Multiple Choice
 * Media
-
+* Branching
+##### Instruction
 All question objects must include the following properties:
 
 | Property | Type | Description | Example |
@@ -386,7 +387,7 @@ Media questions must have the following additional properties:
 | ```src``` | String | A direct URL to the media source. | ```"src": "https://getschema.app/video.mp4"``` |
 | ```thumb``` | String | Required for ```video``` elements. A direct URL to the placeholder image that is displayed in the video player while loading. | ```"thumb": "https://getschema.app/thumbnail.png"``` |
 
-#### Branching
+##### Branching
 To use branching, you need to add two additional properties to the question object that is to be dynamically shown/hidden.
 
 | Property | Type | Description | Example |
@@ -432,7 +433,6 @@ For ```log``` data, these additional variables are included:
 | ------ | ------ | ------ | 
 | ```page``` | String | The page the user visited in the app. Value can be ```home```, ```my-progress```, ```settings```, or ```survey```. If ```survey```, the ```module_index``` variable will differentiate which module was accessed. | 
 | ```timestamp``` | Timestamp | The timestamp when the user visited the page, e.g. ```2019-10-29T16:08:58+11:00```. |
-
 
 
 # Usage
