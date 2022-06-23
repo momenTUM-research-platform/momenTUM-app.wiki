@@ -25,8 +25,6 @@ It supports:
 * A student/subject can have access to see all the surveys in the study.
 
 
-
-
 ### System requirements
 * A student/subject can view new and upcoming studies or already submitted/ongoing studies.
 * A student/subject has the option withdraw from the study
