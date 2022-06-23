@@ -13,23 +13,31 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 }
 ```
 
-### With `properties` and `modules`
+### Properties
 ```
 {
   "properties": {
     "study_id": /* Required String */,
     "study_name": /* Required String */,
     "instructions": /* Required String */,
-    "banner_url":/* Required String */,
-    "support_email":/* Required String */,
-    "support_url":/* Required String */,
-    "ethics":/* Required String */,
+    "banner_url": /* Required String */,
+    "support_email": /* Required String */,
+    "support_url": /* Required String */,
+    "ethics": /* Required String */,
     "pls":/* Required String */,
-    "empty_msg":/* Required String */,
-    "post_url":/* Required String */,
-    "conditions":/* Required Array */,
-    "cache":/* Required Boolean */
+    "empty_msg": /* Required String */,
+    "post_url": /* Required String */,
+    "conditions": /* Required Array */,
+    "cache": /* Required Boolean */
   },
+  ...
+
+```
+
+
+### Modules
+```
+  ...
   "modules": [
     {
       "type":/* Required String */,
@@ -68,13 +76,15 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
           }
         ]
       },
-      "uuid":/* String */,
-      "unlock_after":/* Array */,
-      "shuffle":/* Boolean */
+      "uuid": /* String */,
+      "unlock_after": /* Array */,
+      "shuffle": /* Boolean */
     } 
   ]
 }
+
 ```
+
 ### Different Question Objects Json requests
 
 * Instruction
