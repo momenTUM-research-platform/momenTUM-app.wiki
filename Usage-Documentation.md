@@ -14,7 +14,7 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
 ```
 
 ### With `properties` and `modules`
-
+```
 {
   "properties": {
     "study_id": /* Required String */,
@@ -74,7 +74,7 @@ A study protocol is defined in a JSON file. At the highest level, this file cont
     } 
   ]
 }
-
+```
 ### Different Question Objects Json requests
 
 * Instruction
