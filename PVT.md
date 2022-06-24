@@ -1,6 +1,8 @@
 # PVT
 
-## General
+---
+
+## General overview
 The test works as follows:
 1. The user clicks on a module of type "pvt".
 2. The tutorial page shows up, with an explanation of how to do the test.
@@ -14,6 +16,8 @@ The test works as follows:
 10. The test is repeated as many times as specified in the Study file.
 11. The final page is shown to the user, the user clicks on submit and gets rerouted to the home page
 
+---
+
 ## Output to the server
 Once a user clicks on the `< submit >` button, a HTML-POST is sent to the server specified in the study file.
 The HTML-POST has the following format:
@@ -23,3 +27,9 @@ The HTML-POST has the following format:
     reactionTimes: number[]; // all reaction-times measured.
   }
 ```
+
+---
+
+## Edge case handling
+- If the user doesn't react within the maximum reaction time specified in the study, the "missed entry" is repeated, and not thrown away.
+- If the user reacts too early (before the timer is shown), the test will be restarted, meaning the user will have to wait longer than usual.
