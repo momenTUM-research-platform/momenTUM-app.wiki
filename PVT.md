@@ -30,6 +30,21 @@ The HTML-POST has the following format:
 
 ---
 
-## Edge case handling
-- If the user doesn't react within the maximum reaction time specified in the study, the "missed entry" is repeated, and not thrown away.
-- If the user reacts too early (before the timer is shown), the test will be restarted, meaning the user will have to wait longer than usual.
+## Edge cases
+#### 1. The user doesn't react within the maximum time specified in the study file
+- In this case, the entry will be marked as "-1", and the total number of trials will be incremented by 1. A message will be shown to the user indicating that his reaction took too long.
+
+#### 2. The user reacts too early (before the timer is shown).
+- In this case, the entry will be marked as "-2", and the total number of trials will be incremented by 1. A message will be shown to the user indicating that he reacted too early. The test will be restarted.
+
+## Input for the pvt
+The following parameters are set by the study:
+
+- numOfTrials: Determines, how many reaction times will be measured.
+- timeInterval: Determines the time Interval, in which the timer pops up. The probability distribution is uniform.
+  - min: Determines the minimum number of milliseconds after which the timer could pop up.
+  - max: Determines the maximum number of milliseconds that can pass, before the timer pops up.
+- showResults: Determines, whether after all the tests the user will see the "results page".
+- maxReactionTime: Determines the number of milliseconds, that can pass without reaction, after which the entry will be thrown away, and the test will be restarted.
+- enableExit: Determines, whether the user is able to exit/finish the game early.
+- submitText: Determines the text, which the submit button shows.
