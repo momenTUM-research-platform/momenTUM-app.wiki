@@ -1,6 +1,6 @@
 # PVT
+This is the wiki page of the pvt test in the momenTUM-app Project.
 
----
 
 ## General overview
 The test works as follows:
@@ -19,12 +19,18 @@ The test works as follows:
 ---
 
 ## Output to the server
+(still not implemented)
 Once a user clicks on the `< submit >` button, a HTML-POST is sent to the server specified in the study file.
 The HTML-POST has the following format:
 
 ```
   output: {
-    reactionTimes: number[]; // all reaction-times measured.
+    module_index: ,
+    module_name: ,
+    entries: [],
+    response_time: ,
+    response_time_in_ms: ,
+    alert_time: ,
   }
 ```
 
@@ -48,3 +54,4 @@ The following parameters are set by the study:
 - maxReactionTime: Determines the number of milliseconds, that can pass without reaction, after which the entry will be thrown away, and the test will be restarted.
 - enableExit: Determines, whether the user is able to exit/finish the game early.
 - submitText: Determines the text, which the submit button shows.
+
