@@ -26,7 +26,6 @@ This is the wiki page of the pvt test in the momenTUM-app Project.
 ![RTT-user-activity](https://user-images.githubusercontent.com/101972301/180607635-2716dd27-bd8b-4e44-bb18-a0b59a1bb66c.svg)
 
 ## output data format
-This data will be sent to the server:
 ```
   output: {
     module_index: ,
