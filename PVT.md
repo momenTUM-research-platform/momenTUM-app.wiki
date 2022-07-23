@@ -23,7 +23,7 @@ This is the wiki page of the pvt test in the momenTUM-app Project.
 - In this case, the entry will be marked as "-2", and the total number of trials will be incremented by 1. A message will be shown to the user indicating that he reacted too early. The test will be restarted.
 
 ### diagram
-![RTT-user-activity](https://user-images.githubusercontent.com/101972301/180607635-2716dd27-bd8b-4e44-bb18-a0b59a1bb66c.svg)
+![RTT-user-activity](https://user-images.githubusercontent.com/101972301/180607931-1b390cbf-f499-4c6a-98fb-08f1a56d1f88.svg)
 
 ## output data format
 ```
