@@ -22,7 +22,7 @@ This is the wiki page of the pvt test in the momenTUM-app Project.
 #### 2. The user reacts too early (before the timer is shown).
 - In this case, the entry will be marked as "-2", and the total number of trials will be incremented by 1. A message will be shown to the user indicating that he reacted too early. The test will be restarted.
 
-### diagram:
+### diagram
 ![RTT-user-activity](https://user-images.githubusercontent.com/101972301/180607635-2716dd27-bd8b-4e44-bb18-a0b59a1bb66c.svg)
 
 ## output data format
