@@ -37,15 +37,14 @@ This is the wiki page of the pvt test in the momenTUM-app Project.
   }
 ```
 
-## input data
-The following parameters are set by the study:
+## parameters
+The following parameters can be customized in the study
 
-- trials: defines how many reaction times will be measured.
-- timeInterval: Determines the time Interval, in which the timer pops up. The probability distribution is uniform.
-  - min: Determines the minimum number of milliseconds after which the timer could pop up.
-  - max: Determines the maximum number of milliseconds that can pass, before the timer pops up.
-- showResults: determines, whether after all the tests the user will see the "results page".
-- maxReactionTime: defines the number of milliseconds, that can pass without reaction, after which the entry will be thrown away, and the test will be restarted.
-- enableExit: determines, whether the user is able to exit/finish the game early.
-- submitText: defines the text, which the submit button shows.
+- **trials**: defines how many reaction times will be measured.
+- **min**: Determines the minimum number of milliseconds after which the timer could pop up.
+- **max**: Determines the maximum number of milliseconds that can pass, before the timer pops up.
+- **showResults**: determines, whether after all the tests the user will see the "results page".
+- **maxReactionTime**: defines the number of milliseconds, that can pass without reaction, after which the entry will be thrown away, and the test will be restarted.
+- **enableExit**: determines, whether the user is able to exit/finish the game early.
+- **submitText**: defines the text, which the submit button shows.
 
