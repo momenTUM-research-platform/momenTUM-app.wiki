@@ -1,7 +1,7 @@
 # PVT
 To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html). The diagram files are in the diagrams directory. (not yet created, will do soon)
 
-## how does it work?
+## how does it work? user perspective
 ### description
 1. The user clicks on a module of type "pvt".
 2. The tutorial page shows up, with an explanation of how to do the test.
@@ -24,6 +24,8 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 
 ### diagram
 ![RTT-user-activity](https://user-images.githubusercontent.com/101972301/180607931-1b390cbf-f499-4c6a-98fb-08f1a56d1f88.svg)
+
+## how does it work? software perspective
 
 ## output data format
 ```
