@@ -1,5 +1,5 @@
 # PVT
-To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html). 
+To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html). The diagram files are in the diagrams directory. (not yet created, will do soon)
 
 ## how does it work?
 ### description
