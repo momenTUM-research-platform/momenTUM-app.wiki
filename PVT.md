@@ -31,7 +31,7 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 ## how does it work? software perspective
 ### activity diagrams for class methods
 #### ngOnInit
-![ngOninit](https://user-images.githubusercontent.com/101972301/180759835-139d5610-6467-42d1-9d19-647bb8c4b601.svg)
+![ngOninit](https://user-images.githubusercontent.com/101972301/180760706-ffe605cb-3cf6-4667-ac7a-92e4f56f9d2c.svg)
 
 #### start
 ![start](https://user-images.githubusercontent.com/101972301/180760292-7cd1aef6-7b2a-4b0c-9d34-6a3d615afc0b.svg)
@@ -40,7 +40,8 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 ![RTT](https://user-images.githubusercontent.com/101972301/180760324-cb045594-e736-44be-b925-263ded6c7cac.svg)
 
 #### instructionRTT
-![instructionRTT](https://user-images.githubusercontent.com/101972301/180760337-47503555-132f-4bfb-aabc-a1ebea7f8572.svg)
+![instructionRTT](https://user-images.githubusercontent.com/101972301/180760770-8ad113aa-3e19-4920-9159-5a30304f46e5.svg)
+
 
 #### exit
 ![exit](https://user-images.githubusercontent.com/101972301/180760363-24a1d72d-a3aa-483c-81ee-4d23e127a0e3.svg)
@@ -48,7 +49,7 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 #### countdown
 ![countdown](https://user-images.githubusercontent.com/101972301/180760372-22f9dfd2-2c71-4f68-bc7e-9ea13caeeca9.svg)
 
-
+#### missing methods not modeled yet
 
 ## output data format
 ```
