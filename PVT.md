@@ -1,6 +1,5 @@
 # PVT
 To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html). The diagram files are in the diagrams directory. (not yet created, will do soon)
-
 ## how does it work? user perspective
 ### description
 1. The user clicks on a module of type "pvt".
@@ -15,6 +14,7 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 10. The test is repeated as many times as specified in the Study file.
 11. The final page is shown to the user, the user clicks on submit and gets rerouted to the home page
 
+
 ### edge cases
 #### 1. The user doesn't react within the maximum time specified in the study file
 - In this case, the entry will be marked as "-1", and the total number of trials will be incremented by 1. A message will be shown to the user indicating that his reaction took too long.
@@ -22,10 +22,33 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 #### 2. The user reacts too early (before the timer is shown).
 - In this case, the entry will be marked as "-2", and the total number of trials will be incremented by 1. A message will be shown to the user indicating that he reacted too early. The test will be restarted.
 
-### diagram
+
+### user Activity diagram
 ![RTT-user-activity](https://user-images.githubusercontent.com/101972301/180607931-1b390cbf-f499-4c6a-98fb-08f1a56d1f88.svg)
 
+
+
 ## how does it work? software perspective
+### activity diagrams for class methods
+#### ngOnInit
+![ngOninit](https://user-images.githubusercontent.com/101972301/180759835-139d5610-6467-42d1-9d19-647bb8c4b601.svg)
+
+#### start
+![start](https://user-images.githubusercontent.com/101972301/180760292-7cd1aef6-7b2a-4b0c-9d34-6a3d615afc0b.svg)
+
+## RTT
+![RTT](https://user-images.githubusercontent.com/101972301/180760324-cb045594-e736-44be-b925-263ded6c7cac.svg)
+
+#### instructionRTT
+![instructionRTT](https://user-images.githubusercontent.com/101972301/180760337-47503555-132f-4bfb-aabc-a1ebea7f8572.svg)
+
+#### exit
+![exit](https://user-images.githubusercontent.com/101972301/180760363-24a1d72d-a3aa-483c-81ee-4d23e127a0e3.svg)
+
+#### countdown
+![countdown](https://user-images.githubusercontent.com/101972301/180760372-22f9dfd2-2c71-4f68-bc7e-9ea13caeeca9.svg)
+
+
 
 ## output data format
 ```
@@ -38,6 +61,8 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
     alert_time: ,
   }
 ```
+
+
 
 ## parameters
 The following parameters can be customized in the study
