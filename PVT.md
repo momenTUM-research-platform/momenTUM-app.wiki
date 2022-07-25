@@ -1,5 +1,5 @@
 # PVT
-This is the wiki page of the pvt test in the momenTUM-app Project.
+This is the wiki page of the pvt test in the momenTUM-app Project. To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html)
 
 ## how does it work?
 ### description
