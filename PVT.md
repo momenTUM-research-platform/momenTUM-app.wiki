@@ -37,7 +37,7 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 ![start](https://user-images.githubusercontent.com/101972301/180760292-7cd1aef6-7b2a-4b0c-9d34-6a3d615afc0b.svg)
 
 ## RTT
-![RTT](https://user-images.githubusercontent.com/101972301/180760324-cb045594-e736-44be-b925-263ded6c7cac.svg)
+![RTT](https://user-images.githubusercontent.com/101972301/180767411-92cf3ef0-0e0e-4e0c-989c-871393d0bbc3.svg)
 
 #### instructionRTT
 ![instructionRTT](https://user-images.githubusercontent.com/101972301/180760770-8ad113aa-3e19-4920-9159-5a30304f46e5.svg)
