@@ -86,8 +86,7 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
 }
 ```
 
-## parameters
-The following parameters are taken from the study
+The following class variables are taken from the study
 
 - **trials**: defines how many reaction times will be measured.
 - **min**: Determines the minimum number of milliseconds after which the timer could pop up.
