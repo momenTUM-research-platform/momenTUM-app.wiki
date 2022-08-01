@@ -63,6 +63,27 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
   }
 ```
 
+## input data format (study format)
+```
+{
+  "properties": {
+    /* property attributes */
+  },
+  "modules": [
+    {
+      "type": "pvt",
+      "min_waiting": 
+      "max_waiting":
+      "name":
+      "show":
+      "max_reaction":
+      "exit":
+      "submit_text":
+      /* other module attributes */
+    }
+  ]
+}
+```
 
 
 ## parameters
