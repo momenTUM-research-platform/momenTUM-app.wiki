@@ -72,19 +72,19 @@ To edit the diagrams, use [umletino](http://www.umlet.com/umletino/umletino.html
   "modules": [
     {
       "type": "pvt",
-      "min_waiting": 
-      "max_waiting":
-      "name":
-      "show":
-      "max_reaction":
-      "exit":
-      "submit_text":
+      "name": ..., // string
+      "trials": ..., // number
+      "min_waiting": ..., // number
+      "max_waiting": ..., // number
+      "show": ..., // boolean
+      "max_reaction": ..., // number
+      "exit": ..., //boolean
+      "submit_text": ..., // string
       /* other module attributes */
     }
   ]
 }
 ```
-
 
 ## parameters
 The following parameters can be customized in the study
