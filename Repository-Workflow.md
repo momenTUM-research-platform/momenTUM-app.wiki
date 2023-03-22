@@ -1,3 +1,5 @@
+Follow these steps, if you want to make a change to this repository:
+
 1. Create new branch to work on
 2. Add commits to the branch
 3. Create a PR for the _development_ branch
